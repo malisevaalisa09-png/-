@@ -1,0 +1,100 @@
+/* Загальні стилі */
+* {
+  box-sizing: border-box;
+}
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(180deg, #e2bbf1, #e9ecef);
+  color: #333;
+}
+
+/* Основний контейнер */
+.app {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: 24px;
+  padding: 28px;
+  align-items: start;
+}
+
+/* Бічна панель */
+.panel {
+  background: linear-gradient(180deg, #152430, #536879);
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #f4e1f7;
+}
+h1 {
+  font-size: 20px;
+  margin: 0 0 15px 0;
+  color: #e2e8f0;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+label {
+  display: block;
+  color: #94a3b8;
+  font-size: 14px;
+  margin-top: 12px;
+  font-weight: 500;
+}
+input[type=text], input[type=number], select {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.05);
+  color: #c9bcf7;
+  margin-top: 10px;
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+input[type=text]:focus, input[type=number]:focus, select:focus {
+  outline: none;
+  border-color: #70138d;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* Рядки */
+.row {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+.row input {
+  flex: 1;
+}
+
+/* Кнопки */
+.controls {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+button {
+  border: none;
+  background: linear-gradient(90deg, #38bdf8, #0ea5e9);
+  color: #fff;
+  padding: 12px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+button:hover {
+  background: linear-gradient(90deg, #0ea5e9, #0284c7);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+button:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
